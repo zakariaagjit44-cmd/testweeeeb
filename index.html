@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <title>Exam - Teil 1</title>
+</head>
+<body>
+  <h1>Leseverstehen - Teil 1</h1>
+  <div id="app"></div>
+  <script>
+    fetch('exam.json').then(r=>r.json()).then(data=>{
+      document.getElementById('app').innerText = JSON.stringify(data,null,2);
+    });
+  </script>
+</body>
+</html>

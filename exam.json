@@ -1,0 +1,114 @@
+{
+  "id": "exam-001",
+  "durationSec": 5400,
+  "sections": [
+    {
+      "id": "s1",
+      "title": "Leseverstehen - Teil 1",
+      "points": 25,
+      "passages": [
+        {
+          "id": "p1",
+          "title": "Text 1",
+          "content": "Die Shengsi-Inseln liegen im Ostchinesischen Meer. Nicht einmal 20 der rund 400 Inseln sind bewohnt, und manche, auf denen einst Menschen lebten, wurden wieder verlassen. ...",
+          "question": {
+            "id": "s1q1",
+            "type": "single",
+            "text": "Welche Überschrift passt am besten zu Text 1?",
+            "options": [
+              {
+                "id": "a",
+                "text": "Deutscher Forscher startet Expedition auf Vogelinsel in Südamerika"
+              },
+              {
+                "id": "b",
+                "text": "Die beliebtesten Reiseziele unter den europäischen Inseln"
+              },
+              {
+                "id": "c",
+                "text": "Fernreisen in eine unberührte Tierwelt"
+              },
+              {
+                "id": "d",
+                "text": "Geführte Bootsausflüge zu einsamen Badebuchten"
+              },
+              {
+                "id": "e",
+                "text": "Grüne Geisterinsel in Asien"
+              },
+              {
+                "id": "f",
+                "text": "Immer mehr Reiseunternehmen streichen Thailand aus ihrem Angebot"
+              },
+              {
+                "id": "g",
+                "text": "Inseln zählen weltweit zu den wichtigsten Reisedestinationen"
+              },
+              {
+                "id": "h",
+                "text": "Nachhaltiger Tourismus auf chinesischen Inseln"
+              },
+              {
+                "id": "i",
+                "text": "Tierparadies auf einer Nordseeinsel"
+              },
+              {
+                "id": "j",
+                "text": "Umstrittener Umgang mit Tieren als Touristenmagnet"
+              }
+            ],
+            "answer": "e"
+          }
+        },
+        {
+          "id": "p2",
+          "title": "Text 2",
+          "content": "Der Reiseveranstalter TOURIMARS hat kürzlich eine Befragung durchgeführt ...",
+          "question": {
+            "id": "s1q2",
+            "type": "single",
+            "text": "Welche Überschrift passt am besten zu Text 2?",
+            "options": "same_as_above",
+            "answer": "b"
+          }
+        },
+        {
+          "id": "p3",
+          "title": "Text 3",
+          "content": "Das ostfriesische Memmert ist für seltene Vögel reserviert ...",
+          "question": {
+            "id": "s1q3",
+            "type": "single",
+            "text": "Welche Überschrift passt am besten zu Text 3?",
+            "options": "same_as_above",
+            "answer": "i"
+          }
+        },
+        {
+          "id": "p4",
+          "title": "Text 4",
+          "content": "Die südamerikanischen Galapagosinseln locken nicht mit weißen Sandstränden ...",
+          "question": {
+            "id": "s1q4",
+            "type": "single",
+            "text": "Welche Überschrift passt am besten zu Text 4?",
+            "options": "same_as_above",
+            "answer": "c"
+          }
+        },
+        {
+          "id": "p5",
+          "title": "Text 5",
+          "content": "Dass Elefanten in Thailand teurer sein können als ein 3er-BMW in München ...",
+          "question": {
+            "id": "s1q5",
+            "type": "single",
+            "text": "Welche Überschrift passt am besten zu Text 5?",
+            "options": "same_as_above",
+            "answer": "j"
+          }
+        }
+      ]
+    }
+  ]
+}
